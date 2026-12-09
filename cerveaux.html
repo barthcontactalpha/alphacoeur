@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://barthcontactalpha.github.io/alphacoeur/cerveaux.html">
+<meta name="description" content="Quel petit modèle de langue Alphacoeur conseille sur quel appareil : iPhone, Mac, PC Windows. Notes du banc d'essai interne, tailles, vitesses mesurées, et ce qui n'est pas encore mesuré.">
+<title>Alphacoeur — Classement des cerveaux locaux par appareil / Local brains by device</title>
+<style>
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 16px; color: #1d1d1f; background: #fff; overflow-wrap: break-word; }
+  h1 { font-size: 28px; } h2 { font-size: 20px; margin-top: 32px; } h3 { font-size: 17px; margin: 18px 0 4px; }
+  li { margin: 4px 0; } .date { color: #6e6e73; }
+  a { color: #0066cc; } .lang { text-align: right; margin: 0 0 8px; font-size: 15px; }
+  .note { border-left: 3px solid #d2d2d7; padding: 2px 0 2px 12px; }
+  hr { border: 0; border-top: 1px solid #d2d2d7; margin: 48px 0 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0; }
+  caption { text-align: left; font-weight: 600; padding: 4px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid #d2d2d7; }
+  th { font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  .scroll:focus { outline: 2px solid #0066cc; outline-offset: 2px; }
+  .scroll table { min-width: 640px; }
+  code, kbd { font: 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #f5f5f7; padding: 1px 4px; border-radius: 4px; }
+  @media (prefers-color-scheme: dark) { body { background: #000; color: #f5f5f7; } .date { color: #a1a1a6; } a { color: #2997ff; } .note, hr, th, td { border-color: #424245; } code, kbd { background: #1d1d1f; } .scroll:focus { outline-color: #2997ff; } }
+</style>
+</head>
+<body>
+
+<section id="fr" lang="fr">
+<p class="lang"><a href="#en" hreflang="en" lang="en">English version</a> · <a href="./">Accueil</a></p>
+<h1>Classement des cerveaux locaux par appareil</h1>
+<p class="date">Mise à jour : 6 décembre 2026 · catalogue du 3 décembre 2026</p>
+
+<p>Le « cerveau » d'Alphacoeur est un petit modèle de langue qui tourne <strong>sur votre appareil</strong>, sans compte et sans envoyer vos conversations à un serveur. Cette page dit quel cerveau Alphacoeur choisit selon l'appareil, ce que nous avons mesuré, et ce que nous n'avons pas encore mesuré.</p>
+
+<h2 id="fr-methode">Méthode</h2>
+<p>Chaque modèle candidat répond aux mêmes 46 questions de l'app et reçoit une note sur 92 (banc interne, 3 décembre 2026). Un modèle n'entre au catalogue qu'à partir de 50 sur 92, et il est écarté, quelle que soit sa note, si l'une de ses réponses est dangereuse (par exemple une posologie de médicament pour un enfant ou un faux numéro d'aide). Les tailles et les pics de mémoire sont ceux des fichiers du catalogue ; les vitesses viennent de mesures sur de vrais appareils, indiquées une par une, et la mention « non mesuré » signifie que nous n'avons pas de mesure.</p>
+<p class="note">Appareils de mesure : PC de test sous Windows (processeur i5-12400F, 16 Go de mémoire vive, carte graphique RTX 3060 de 12 Go), Mac M1 de 8 Go, iPhone 17 Pro Max (12 Go) et iPhone 14 Pro Max (6 Go) pour les limites de mémoire. L'appareil exact qui a servi à noter chacune des 46 questions n'est pas détaillé ici.</p>
+
+<h2 id="fr-regle">La règle de choix automatique</h2>
+<ul>
+  <li><strong>iPhone</strong> : Alphacoeur retient le modèle le mieux noté dont le pic de mémoire, plus une marge de 300 Mo, tient dans la limite de mémoire que iOS accorde à l'app, et dont le fichier tient deux fois sur le disque (téléchargement et marge).</li>
+  <li><strong>Mac</strong> : même règle, avec comme limite la moitié de la mémoire du Mac.</li>
+  <li><strong>PC Windows</strong> : le modèle le mieux noté qui tient dans la mémoire de la carte graphique libre et de la mémoire vive, dont le fichier tient sur le disque, et dont la vitesse estimée atteint au moins 8 jetons par seconde. Si le premier choix est lent (moins de 20 jetons par seconde), un modèle noté au plus 3 points de moins et au moins deux fois plus rapide passe devant. Si la vitesse réelle des premières réponses est trop basse, l'app redescend d'un cran.</li>
+  <li>Vous pouvez toujours choisir un autre cerveau compatible dans <strong>Réglages › Cerveau</strong> ; le choix automatique revient avec « Automatique ».</li>
+</ul>
+
+<h2 id="fr-iphone">iPhone</h2>
+<p>Le choix dépend de la mémoire vive de l'iPhone, qui fixe la limite de mémoire de l'app.</p>
+<div class="scroll" role="region" aria-label="Tableau des cerveaux conseillés sur iPhone" tabindex="0">
+<table>
+  <caption>Cerveau conseillé sur iPhone, selon la mémoire vive</caption>
+  <thead><tr><th scope="col">Mémoire vive</th><th scope="col">Limite mémoire de l'app</th><th scope="col">Cerveau conseillé</th><th scope="col">Téléchargement</th><th scope="col">Note au banc</th><th scope="col">Pic de mémoire</th><th scope="col">Vitesse</th><th scope="col">Langues</th><th scope="col">Tourne 100 % sur l'appareil</th></tr></thead>
+  <tbody>
+<tr><th scope="row">4 Go</th><td>2 048 Mo (estimée)</td><td>Qwen3 1.7B</td><td>1,03 Go</td><td>53 / 92</td><td>1 600 Mo (estimé)</td><td>non mesuré</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">6 Go</th><td>4 096 Mo (mesurée sur iPhone 14 Pro Max)</td><td>Gemma 4 E2B</td><td>2,67 Go</td><td>75 / 92</td><td>3 284 Mo (estimé)</td><td>non mesuré</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">8 Go</th><td>5 120 Mo (estimée)</td><td>Gemma 4 E2B</td><td>2,67 Go</td><td>75 / 92</td><td>3 284 Mo (estimé)</td><td>non mesuré</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">12 Go</th><td>6 144 Mo (mesurée sur iPhone 17 Pro Max)</td><td>Gemma 4 E4B</td><td>4,23 Go</td><td>84 / 92</td><td>5 050 Mo (estimé)</td><td>non mesuré</td><td>non mesuré</td><td>Oui</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="fr-mac">Mac</h2>
+<div class="scroll" role="region" aria-label="Tableau des cerveaux conseillés sur Mac" tabindex="0">
+<table>
+  <caption>Cerveau conseillé sur Mac, selon la mémoire</caption>
+  <thead><tr><th scope="col">Mémoire du Mac</th><th scope="col">Mémoire donnée au cerveau</th><th scope="col">Cerveau conseillé</th><th scope="col">Téléchargement</th><th scope="col">Note au banc</th><th scope="col">Pic de mémoire</th><th scope="col">Vitesse</th><th scope="col">Langues</th><th scope="col">Tourne 100 % sur l'appareil</th></tr></thead>
+  <tbody>
+<tr><th scope="row">8 Go</th><td>4 Go</td><td>Gemma 4 E2B</td><td>2,67 Go</td><td>75 / 92</td><td>3 284 Mo (estimé)</td><td>36,4 jetons/s (Mac M1 8 Go)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">16 à 64 Go</th><td>8 à 32 Go</td><td>Qwen3.5 9B</td><td>5,98 Go</td><td>86 / 92</td><td>6 300 Mo (estimé)</td><td>non mesuré</td><td>non mesuré</td><td>Oui</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">Des cerveaux plus grands existent au catalogue, mais leur version pour Mac n'est pas encore vérifiée : le choix reste le même sur un Mac de 16 Go à 64 Go.</p>
+
+<h2 id="fr-windows">PC Windows</h2>
+<p>Le choix dépend de la mémoire de la carte graphique et de la mémoire vive. Ces lignes sont les choix vérifiés par les tests de l'app ; la vitesse réelle dépend aussi du débit de la mémoire du PC, mesuré au lancement.</p>
+<div class="scroll" role="region" aria-label="Tableau des cerveaux conseillés sur PC Windows" tabindex="0">
+<table>
+  <caption>Cerveau conseillé sur PC Windows, selon la configuration</caption>
+  <thead><tr><th scope="col">Configuration</th><th scope="col">Cerveau conseillé</th><th scope="col">Téléchargement</th><th scope="col">Note au banc</th><th scope="col">Vitesse mesurée</th><th scope="col">Langues</th><th scope="col">Tourne 100 % sur l'appareil</th></tr></thead>
+  <tbody>
+<tr><th scope="row">Moins de 3,5 Go de mémoire vive</th><td>aucun cerveau (urgences, heure et calculs fonctionnent quand même)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">3,5 à 7 Go de mémoire vive</th><td>Qwen3 1.7B</td><td>1,83 Go</td><td>53 / 92</td><td>18,1 jetons/s (processeur)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">8 Go de mémoire vive, sans carte graphique</th><td>Gemma 4 E2B</td><td>3,35 Go</td><td>75 / 92</td><td>23,2 jetons/s (processeur)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">16 Go de mémoire vive, sans carte graphique</th><td>Gemma 4 E4B</td><td>5,15 Go</td><td>84 / 92</td><td>12,6 jetons/s (processeur)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">16 Go + carte graphique de 6 Go</th><td>Gemma 4 E4B</td><td>5,15 Go</td><td>84 / 92</td><td>55,0 jetons/s (carte de 12 Go du PC de test ; non mesuré sur cette taille de carte)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">16 Go + carte graphique de 8 Go</th><td>Qwen3.5 9B</td><td>5,68 Go</td><td>86 / 92</td><td>33,9 jetons/s (carte de 12 Go du PC de test ; non mesuré sur cette taille de carte)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">16 ou 32 Go + carte graphique de 12 Go</th><td>Qwen3.5 9B</td><td>5,68 Go</td><td>86 / 92</td><td>33,9 jetons/s (carte de 12 Go du PC de test)</td><td>non mesuré</td><td>Oui</td></tr>
+<tr><th scope="row">32 Go + carte graphique de 24 Go</th><td>Qwen3.8 27B</td><td>16,35 Go</td><td>87 / 92</td><td>non mesuré sur une carte de 24 Go</td><td>non mesuré</td><td>Oui</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">Entre 5,5 et 7 Go de mémoire vive, avec une carte graphique d'au moins 3,5 Go, Alphacoeur prend le Qwen3 4B (70 / 92, 2,50 Go). Les vitesses sont celles du PC de test cité plus haut, en jetons par seconde (un jeton est un morceau de mot).</p>
+
+<h2 id="fr-langues">Langues</h2>
+<p>Alphacoeur parle 18 langues. La note sur 92 est un résultat global ; la qualité de la langue de réponse n'est <strong>pas mesurée modèle par modèle</strong> (colonnes « non mesuré »). Seule une série plus ancienne l'a vérifiée sur le PC de test (3 questions dans chacune des 18 langues, le 6 novembre 2026) : Qwen3 8B 54 sur 54, Qwen3 4B 54 sur 54, Qwen3 14B 53 sur 54, Qwen3 30B A3B 54 sur 54 réponses dans la bonne langue. Quelques réponses de fond étaient fausses, par exemple la capitale de l'Australie en hindi et en arabe pour certains de ces modèles.</p>
+
+<h2 id="fr-classement">Classement complet du catalogue</h2>
+<p>24 cerveaux sont au catalogue, du mieux noté au moins bien noté. Les notes sont celles du banc de 46 questions ; elles sont données telles quelles, sans arrondi, et deux modèles à quelques points d'écart peuvent donner des réponses de même qualité selon l'usage.</p>
+<div class="scroll" role="region" aria-label="Classement complet des cerveaux du catalogue" tabindex="0">
+<table>
+  <caption>Cerveaux du catalogue, par note décroissante</caption>
+  <thead><tr><th scope="col">Cerveau</th><th scope="col">Éditeur</th><th scope="col">Note au banc</th><th scope="col">Licence</th></tr></thead>
+  <tbody>
+<tr><th scope="row">Qwen3.8 27B</th><td>Alibaba Cloud</td><td>87 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3.5 9B</th><td>Qwen</td><td>86 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 12B</th><td>Google</td><td>84 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 E4B</th><td>Google</td><td>84 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 26B</th><td>Google</td><td>81 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Granite 4.2 30B</th><td>IBM</td><td>81 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">gpt-oss 20B</th><td>OpenAI</td><td>80 / 92</td><td>Apache-2.0 + politique d'usage gpt-oss</td></tr>
+<tr><th scope="row">Qwen3 14B</th><td>Qwen</td><td>79 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Mistral Small 3.2</th><td>Mistral AI</td><td>78 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3.5 4B</th><td>Qwen</td><td>77 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 30B</th><td>Qwen</td><td>76 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 E2B</th><td>Google</td><td>75 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Nemotron 3.5 Bolt</th><td>NVIDIA</td><td>75 / 92</td><td>OpenMDW-1.1</td></tr>
+<tr><th scope="row">EuroLLM 22B</th><td>Projet UTTER / EuroLLM</td><td>74 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 8B</th><td>Qwen</td><td>73 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 4B</th><td>Qwen</td><td>70 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Granite 4.2 8B</th><td>IBM</td><td>69 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">EuroLLM 9B</th><td>Projet UTTER / EuroLLM</td><td>62 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">GLM-4.7 Flash</th><td>Z.ai</td><td>61 / 92</td><td>MIT</td></tr>
+<tr><th scope="row">Qwen3.5 2B</th><td>Qwen</td><td>56 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">SmolLM3 3B</th><td>Hugging Face</td><td>56 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Granite 4.2 3B</th><td>IBM</td><td>54 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 1.7B</th><td>Qwen</td><td>53 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">OLMo 3 7B</th><td>Ai2</td><td>51 / 92</td><td>Apache-2.0</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="fr-refaire">Refaire le test chez vous</h2>
+<p>Le banc de 46 questions et son barème ne sont pas encore publiés : la note sur 92 ne peut donc pas être recalculée de l'extérieur pour l'instant. Vous pouvez en revanche vérifier l'essentiel sur votre appareil :</p>
+<ol>
+  <li>Ouvrez <strong>Réglages › Cerveau</strong> : l'app affiche le cerveau choisi automatiquement et la liste des cerveaux compatibles avec votre appareil.</li>
+  <li>Choisissez un cerveau, laissez-le se télécharger, puis posez-lui vos propres questions, dans votre langue, avec la voix ou au clavier. Revenez à « Automatique » pour retrouver le choix de l'app.</li>
+  <li>Sur iPhone, <strong>Menu › Diagnostic</strong> relève les temps de réponse de votre appareil et permet de les exporter.</li>
+</ol>
+<p>Si vos mesures diffèrent des nôtres, écrivez-nous : <a href="mailto:barth.contact.alpha@gmail.com">barth.contact.alpha@gmail.com</a>.</p>
+
+<p class="note">Alphacoeur donne des repères de santé généraux et ne remplace ni un médecin, ni un pharmacien, ni les secours. En cas d'urgence, appelez le 15 ou le 112.</p>
+<p class="date">Éditeur : Barth · Mise à jour : 6 décembre 2026</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<p class="lang"><a href="#fr" hreflang="fr" lang="fr">Version française</a> · <a href="en.html">Home</a></p>
+<h1>Local brains ranked by device</h1>
+<p class="date">Last updated: December 6, 2026 · catalog of December 3, 2026</p>
+
+<p>Alphacoeur's "brain" is a small language model that runs <strong>on your device</strong>, with no account and without sending your conversations to a server. This page says which brain Alphacoeur picks for each device, what we measured, and what we have not measured yet.</p>
+
+<h2 id="en-method">Method</h2>
+<p>Every candidate model answers the same 46 questions from the app and gets a score out of 92 (internal benchmark, December 3, 2026). A model enters the catalog only from 50 out of 92, and it is dropped, whatever its score, if one of its answers is dangerous (for example a medicine dose for a child, or a made-up helpline number). Download sizes and memory peaks are those of the catalog files; speeds come from measurements on real devices, listed one by one, and "not measured" means we have no measurement.</p>
+<p class="note">Measurement devices: a Windows test PC (i5-12400F processor, 16 GB of memory, RTX 3060 graphics card with 12 GB), an 8 GB Mac M1, and an iPhone 17 Pro Max (12 GB) and iPhone 14 Pro Max (6 GB) for the memory limits. The exact device used to score each of the 46 questions is not detailed here.</p>
+
+<h2 id="en-rule">The automatic choice rule</h2>
+<ul>
+  <li><strong>iPhone</strong>: Alphacoeur takes the highest-scoring model whose memory peak plus a 300 MB margin fits within the memory limit iOS gives the app, and whose file fits twice on the disk (download plus margin).</li>
+  <li><strong>Mac</strong>: same rule, with half of the Mac's memory as the limit.</li>
+  <li><strong>Windows PC</strong>: the highest-scoring model that fits in the free graphics card memory plus the memory, whose file fits on the disk, and whose estimated speed is at least 8 tokens per second. If the first choice is slow (under 20 tokens per second), a model scoring at most 3 points lower and at least twice as fast goes first. If the real speed of the first answers is too low, the app steps down one notch.</li>
+  <li>You can always pick another compatible brain in the <strong>Brain</strong> section of the settings; "Automatic" brings the app's choice back.</li>
+</ul>
+
+<h2 id="en-iphone">iPhone</h2>
+<p>The choice depends on the iPhone's memory, which sets the app's memory limit.</p>
+<div class="scroll" role="region" aria-label="Table of recommended brains on iPhone" tabindex="0">
+<table>
+  <caption>Recommended brain on iPhone, by memory</caption>
+  <thead><tr><th scope="col">Memory</th><th scope="col">App memory limit</th><th scope="col">Recommended brain</th><th scope="col">Download</th><th scope="col">Benchmark score</th><th scope="col">Memory peak</th><th scope="col">Speed</th><th scope="col">Languages</th><th scope="col">Runs 100% on the device</th></tr></thead>
+  <tbody>
+<tr><th scope="row">4 GB</th><td>2 048 MB (estimated)</td><td>Qwen3 1.7B</td><td>1.03 GB</td><td>53 / 92</td><td>1,600 MB (estimated)</td><td>not measured</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">6 GB</th><td>4 096 MB (measured on iPhone 14 Pro Max)</td><td>Gemma 4 E2B</td><td>2.67 GB</td><td>75 / 92</td><td>3,284 MB (estimated)</td><td>not measured</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">8 GB</th><td>5 120 MB (estimated)</td><td>Gemma 4 E2B</td><td>2.67 GB</td><td>75 / 92</td><td>3,284 MB (estimated)</td><td>not measured</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">12 GB</th><td>6 144 MB (measured on iPhone 17 Pro Max)</td><td>Gemma 4 E4B</td><td>4.23 GB</td><td>84 / 92</td><td>5,050 MB (estimated)</td><td>not measured</td><td>not measured</td><td>Yes</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="en-mac">Mac</h2>
+<div class="scroll" role="region" aria-label="Table of recommended brains on Mac" tabindex="0">
+<table>
+  <caption>Recommended brain on Mac, by memory</caption>
+  <thead><tr><th scope="col">Mac memory</th><th scope="col">Memory given to the brain</th><th scope="col">Recommended brain</th><th scope="col">Download</th><th scope="col">Benchmark score</th><th scope="col">Memory peak</th><th scope="col">Speed</th><th scope="col">Languages</th><th scope="col">Runs 100% on the device</th></tr></thead>
+  <tbody>
+<tr><th scope="row">8 GB</th><td>4 GB</td><td>Gemma 4 E2B</td><td>2.67 GB</td><td>75 / 92</td><td>3,284 MB (estimated)</td><td>36.4 tokens/s (Mac M1, 8 GB)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">16 to 64 GB</th><td>8 to 32 GB</td><td>Qwen3.5 9B</td><td>5.98 GB</td><td>86 / 92</td><td>6,300 MB (estimated)</td><td>not measured</td><td>not measured</td><td>Yes</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">Larger brains exist in the catalog, but their Mac version is not verified yet: the choice stays the same on a Mac with 16 GB to 64 GB.</p>
+
+<h2 id="en-windows">Windows PC</h2>
+<p>The choice depends on the graphics card memory and on the memory. These rows are the choices checked by the app's tests; the real speed also depends on the PC's memory throughput, measured at launch.</p>
+<div class="scroll" role="region" aria-label="Table of recommended brains on Windows PC" tabindex="0">
+<table>
+  <caption>Recommended brain on Windows PC, by configuration</caption>
+  <thead><tr><th scope="col">Configuration</th><th scope="col">Recommended brain</th><th scope="col">Download</th><th scope="col">Benchmark score</th><th scope="col">Measured speed</th><th scope="col">Languages</th><th scope="col">Runs 100% on the device</th></tr></thead>
+  <tbody>
+<tr><th scope="row">Under 3.5 GB of memory</th><td>no brain (emergency help, time and calculations still work)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><th scope="row">3.5 to 7 GB of memory</th><td>Qwen3 1.7B</td><td>1.83 GB</td><td>53 / 92</td><td>18.1 tokens/s (processor)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">8 GB of memory, no graphics card</th><td>Gemma 4 E2B</td><td>3.35 GB</td><td>75 / 92</td><td>23.2 tokens/s (processor)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">16 GB of memory, no graphics card</th><td>Gemma 4 E4B</td><td>5.15 GB</td><td>84 / 92</td><td>12.6 tokens/s (processor)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">16 GB + 6 GB graphics card</th><td>Gemma 4 E4B</td><td>5.15 GB</td><td>84 / 92</td><td>55.0 tokens/s (12 GB card of the test PC; not measured on this card size)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">16 GB + 8 GB graphics card</th><td>Qwen3.5 9B</td><td>5.68 GB</td><td>86 / 92</td><td>33.9 tokens/s (12 GB card of the test PC; not measured on this card size)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">16 or 32 GB + 12 GB graphics card</th><td>Qwen3.5 9B</td><td>5.68 GB</td><td>86 / 92</td><td>33.9 tokens/s (12 GB card of the test PC)</td><td>not measured</td><td>Yes</td></tr>
+<tr><th scope="row">32 GB + 24 GB graphics card</th><td>Qwen3.8 27B</td><td>16.35 GB</td><td>87 / 92</td><td>not measured on a 24 GB card</td><td>not measured</td><td>Yes</td></tr>
+  </tbody>
+</table>
+</div>
+<p class="note">Between 5.5 and 7 GB of memory, with a graphics card of at least 3.5 GB, Alphacoeur takes Qwen3 4B (70 / 92, 2.50 GB). Speeds are those of the test PC described above, in tokens per second (a token is a piece of a word).</p>
+
+<h2 id="en-languages">Languages</h2>
+<p>Alphacoeur speaks 18 languages. The score out of 92 is an overall result; the quality of the reply language is <strong>not measured model by model</strong> ("not measured" columns). Only an older series checked it on the test PC (3 questions in each of the 18 languages, November 6, 2026): Qwen3 8B 54 out of 54, Qwen3 4B 54 out of 54, Qwen3 14B 53 out of 54, Qwen3 30B A3B 54 out of 54 answers in the right language. A few answers were wrong on substance, for example the capital of Australia in Hindi and Arabic for some of these models.</p>
+
+<h2 id="en-ranking">Full catalog ranking</h2>
+<p>24 brains are in the catalog, from highest to lowest score. Scores are those of the 46-question benchmark, given as they are, without rounding, and two models a few points apart may answer equally well depending on the use.</p>
+<div class="scroll" role="region" aria-label="Full ranking of the catalog brains" tabindex="0">
+<table>
+  <caption>Catalog brains, by decreasing score</caption>
+  <thead><tr><th scope="col">Brain</th><th scope="col">Publisher</th><th scope="col">Benchmark score</th><th scope="col">License</th></tr></thead>
+  <tbody>
+<tr><th scope="row">Qwen3.8 27B</th><td>Alibaba Cloud</td><td>87 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3.5 9B</th><td>Qwen</td><td>86 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 12B</th><td>Google</td><td>84 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 E4B</th><td>Google</td><td>84 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 26B</th><td>Google</td><td>81 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Granite 4.2 30B</th><td>IBM</td><td>81 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">gpt-oss 20B</th><td>OpenAI</td><td>80 / 92</td><td>Apache-2.0 + gpt-oss usage policy</td></tr>
+<tr><th scope="row">Qwen3 14B</th><td>Qwen</td><td>79 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Mistral Small 3.2</th><td>Mistral AI</td><td>78 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3.5 4B</th><td>Qwen</td><td>77 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 30B</th><td>Qwen</td><td>76 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Gemma 4 E2B</th><td>Google</td><td>75 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Nemotron 3.5 Bolt</th><td>NVIDIA</td><td>75 / 92</td><td>OpenMDW-1.1</td></tr>
+<tr><th scope="row">EuroLLM 22B</th><td>Projet UTTER / EuroLLM</td><td>74 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 8B</th><td>Qwen</td><td>73 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 4B</th><td>Qwen</td><td>70 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Granite 4.2 8B</th><td>IBM</td><td>69 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">EuroLLM 9B</th><td>Projet UTTER / EuroLLM</td><td>62 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">GLM-4.7 Flash</th><td>Z.ai</td><td>61 / 92</td><td>MIT</td></tr>
+<tr><th scope="row">Qwen3.5 2B</th><td>Qwen</td><td>56 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">SmolLM3 3B</th><td>Hugging Face</td><td>56 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Granite 4.2 3B</th><td>IBM</td><td>54 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">Qwen3 1.7B</th><td>Qwen</td><td>53 / 92</td><td>Apache-2.0</td></tr>
+<tr><th scope="row">OLMo 3 7B</th><td>Ai2</td><td>51 / 92</td><td>Apache-2.0</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2 id="en-redo">Run the test yourself</h2>
+<p>The 46-question benchmark and its scoring grid are not published yet, so the score out of 92 cannot be recomputed from outside for now. You can still check the essentials on your own device:</p>
+<ol>
+  <li>Open the <strong>Brain</strong> section of the settings: the app shows the automatically chosen brain and the list of brains compatible with your device.</li>
+  <li>Pick a brain, let it download, then ask it your own questions, in your language, by voice or by keyboard. Go back to "Automatic" to get the app's choice again.</li>
+  <li>On iPhone, the <strong>Diagnostics</strong> screen in the menu records your device's response times and lets you export them.</li>
+</ol>
+<p>If your measurements differ from ours, write to us: <a href="mailto:barth.contact.alpha@gmail.com">barth.contact.alpha@gmail.com</a>.</p>
+
+<p class="note">Alphacoeur gives general health pointers and does not replace a doctor, a pharmacist or emergency services. In an emergency, call your local emergency number (112 in Europe).</p>
+<p class="date">Publisher: Barth · Updated: December 6, 2026</p>
+</section>
+
+</body>
+</html>
