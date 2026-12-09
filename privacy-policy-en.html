@@ -30,7 +30,7 @@
   <li><a href="#device">What stays on your device</a></li>
   <li><a href="#permissions">Permissions, platform by platform</a></li>
   <li><a href="#services">Online services</a></li>
-  <li><a href="#journal">Outgoing-requests log and “Block everything” mode</a></li>
+  <li><a href="#journal">The “What leaves the device” screen</a></li>
   <li><a href="#subscription">Subscriptions and payment</a></li>
   <li><a href="#transfers">Transfers between your devices</a></li>
   <li><a href="#server">Server edition (teams)</a></li>
@@ -91,7 +91,7 @@
 </ul>
 
 <h2 id="services">Online services</h2>
-<p>When an answer needs the Internet, Alphacoeur queries the relevant service directly, without any identifier or personal data, sending only what is necessary (for example the name of a city). As with any Internet connection, these services see your connection's IP address. Each applies its own privacy policy. In the app, the “What leaves the device” screen gives the exact list for your version, with the <a href="#journal">outgoing-requests log</a>.</p>
+<p>When an answer needs the Internet, Alphacoeur queries the relevant service directly, without any identifier or personal data, sending only what is necessary (for example the name of a city). As with any Internet connection, these services see your connection's IP address. Each applies its own privacy policy. In the app, the “What leaves the device” screen gives the exact list for your version (see <a href="#journal">below</a>).</p>
 <ul>
   <li>places and time zones: the city name only (on iPhone, iPad and Mac, Apple geocoding); the city you set is kept on the device after the first time;</li>
   <li>weather: MET Norway, the Norwegian Meteorological Institute (api.met.no), which only receives the city's position rounded to about 1 km; sunrise and sunset are calculated on the device, without network;</li>
@@ -120,17 +120,13 @@
 <p><strong>Siri</strong>: if you go through “Hey Siri, ask Alphacoeur”, the request is first handled by Siri, under Apple's policy.</p>
 <p><strong>Reporting an answer</strong>: on an answer written by an AI, “Report this answer” prepares an email to the publisher containing only your question, the answer, its origin (local brain, team server or online AI) and the app version. Nothing is sent automatically: you review the email and decide whether to send it from your mail app. If you send it, the publisher receives that email and your email address, used only to handle the report and reply to you, then deleted.</p>
 
-<h2 id="journal">Outgoing-requests log and “Block everything” mode</h2>
-<p>Every time Alphacoeur sends a request over the Internet, it goes through a single gate in the app, which records it before sending it. The <strong>“What leaves the device”</strong> screen (Settings) shows this log: a counter for today and for the week, and the list of every outgoing request with its time, the service contacted, its address and the words sent.</p>
+<h2 id="journal">The “What leaves the device” screen</h2>
+<p>In the app, the <strong>“What leaves the device”</strong> screen (Settings) explains, service by service, what stays on the device and what can leave it: which request is sent, to which service and with which words (for example the name of a city for the weather, the search words for Wikipedia, the codes of the two currencies for exchange rates). For your version of the app, it covers the services listed above, as well as the subscription, health and emergencies, transfers between your devices and the microphone.</p>
 <ul>
-  <li><strong>Local and encrypted</strong>: the log stays on the device, encrypted (Apple Keychain and data protection, Windows data protection). It is excluded from device backups and from Alphacoeur's own backup.</li>
-  <li><strong>Never sent</strong>: not to the publisher, not to any service, not to your other devices. It is never synchronized.</li>
-  <li><strong>30 days</strong>: older entries are deleted automatically; the log keeps at most 2,000 entries.</li>
-  <li><strong>No private sentences</strong>: only the words actually sent to the service (already cleaned of anything about you) are recorded. If the privacy filter judges some words private, they are not copied into the log (“Private words: not copied into the log”).</li>
-  <li><strong>Erasable</strong>: “Clear the log” in the “What leaves the device” screen, or “Erase all my data”. The “Export the report” button prepares a file that you share or not: nothing leaves on its own.</li>
-  <li><strong>Under the answer</strong>: when an answer needed the Internet, “Checked online: …” names the services queried.</li>
+  <li><strong>An explanation, not a record</strong>: in the current version of the app (1.1.3), this screen is fixed text. Alphacoeur does not keep a list of your requests, so there is nothing about them to store, synchronize or send.</li>
+  <li><strong>To limit what leaves</strong>: turn off “Check questions on the web” in Settings (factual questions are then no longer sent on their own), keep the “Online AI” button in the chat off and do not save an online AI key. A sentence about you or your loved ones is never sent on its own, whatever the setting.</li>
+  <li>Version 1.1.3 has no single setting that blocks every request to the Internet. Links you open yourself in your browser, app-store updates and Siri are handled by the system, not by Alphacoeur.</li>
 </ul>
-<p><strong>Block everything (100% local mode)</strong>: this setting in the “What leaves the device” screen blocks every Alphacoeur request to the Internet: search, weather, exchange rates, images, web pages, online AI, brain download and team server. Alphacoeur then answers with what it can do on the device and says so clearly when a request needs the Internet (“100% local mode is on…”). Links you open yourself in your browser, app-store updates and Siri are handled by the system, not by Alphacoeur, and are not covered.</p>
 <h2 id="subscription">Subscriptions and payment</h2>
 <p>Alphacoeur is free to download; the optional “Alphacoeur Premium” subscription and the Server edition subscriptions are bought in the app, through your device's store: the <strong>App Store</strong> (iPhone, iPad, Mac) or the <strong>Microsoft Store</strong> (Windows). <strong>Payment is handled entirely by the store</strong>: we receive no payment data (no card, no name, no address, no account identifier). The store processes the purchase under its own privacy policy, and it is the store that sends the receipt or invoice.</p>
 <p>Alphacoeur checks the subscription on your device, using the purchase proofs provided by the store, without any server run by the publisher: nothing is sent to the publisher. For a Server edition subscription, the store's purchase proof is sent <strong>only to your team's server</strong>, on your local network, which checks it itself, without contacting the store or the publisher.</p>

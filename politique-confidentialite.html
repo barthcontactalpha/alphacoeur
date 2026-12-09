@@ -30,7 +30,7 @@
   <li><a href="#appareil">Ce qui reste sur votre appareil</a></li>
   <li><a href="#autorisations">Autorisations, plateforme par plateforme</a></li>
   <li><a href="#services">Services en ligne</a></li>
-  <li><a href="#journal">Journal des sorties et mode « Tout bloquer »</a></li>
+  <li><a href="#journal">L'écran « Ce qui sort de l'appareil »</a></li>
   <li><a href="#abonnement">Abonnements et paiement</a></li>
   <li><a href="#transferts">Transferts entre vos appareils</a></li>
   <li><a href="#serveur">Édition Serveur (équipes)</a></li>
@@ -91,7 +91,7 @@
 </ul>
 
 <h2 id="services">Services en ligne</h2>
-<p>Quand une réponse demande Internet, Alphacoeur interroge directement le service concerné, sans identifiant ni donnée personnelle, en n'envoyant que ce qui est nécessaire (par exemple le nom d'une ville). Comme pour toute connexion Internet, ces services voient l'adresse IP de votre connexion. Chacun applique sa propre politique de confidentialité. Dans l'app, l'écran « Ce qui sort de l'appareil » donne la liste exacte pour votre version, avec le <a href="#journal">journal des sorties</a>.</p>
+<p>Quand une réponse demande Internet, Alphacoeur interroge directement le service concerné, sans identifiant ni donnée personnelle, en n'envoyant que ce qui est nécessaire (par exemple le nom d'une ville). Comme pour toute connexion Internet, ces services voient l'adresse IP de votre connexion. Chacun applique sa propre politique de confidentialité. Dans l'app, l'écran « Ce qui sort de l'appareil » donne la liste exacte pour votre version (voir <a href="#journal">plus bas</a>).</p>
 <ul>
   <li>lieux et fuseaux horaires : le nom de la ville seulement (sur iPhone, iPad et Mac, géocodage d'Apple) ; la ville réglée est gardée sur l'appareil après la première fois ;</li>
   <li>météo : MET Norway, l'Institut météorologique norvégien (api.met.no), qui reçoit seulement la position de la ville arrondie à environ 1 km ; le lever et le coucher du soleil sont calculés sur l'appareil, sans réseau ;</li>
@@ -120,17 +120,13 @@
 <p><strong>Siri</strong> : si vous passez par « Dis Siri, demander à Alphacoeur », la demande est d'abord traitée par Siri, selon la politique d'Apple.</p>
 <p><strong>Signaler une réponse</strong> : sur une réponse écrite par une IA, « Signaler cette réponse » prépare un courriel adressé à l'éditeur, qui contient seulement votre question, la réponse, son origine (cerveau local, serveur de l'équipe ou IA en ligne) et la version de l'app. Rien ne part automatiquement : vous relisez le courriel et décidez de l'envoyer depuis votre messagerie. Si vous l'envoyez, l'éditeur reçoit ce courriel et votre adresse e-mail, utilisés seulement pour traiter le signalement et vous répondre, puis supprimés.</p>
 
-<h2 id="journal">Journal des sorties et mode « Tout bloquer »</h2>
-<p>Chaque fois qu'Alphacoeur envoie une requête sur Internet, elle passe par un point de passage unique de l'app, qui la note avant de l'envoyer. L'écran <strong>« Ce qui sort »</strong> (Réglages) affiche ce journal : un compteur du jour et de la semaine, et la liste de chaque sortie avec son heure, le service contacté, son adresse et les mots envoyés.</p>
+<h2 id="journal">L'écran « Ce qui sort de l'appareil »</h2>
+<p>Dans l'app, l'écran <strong>« Ce qui sort de l'appareil »</strong> (Réglages) explique, service par service, ce qui reste sur l'appareil et ce qui peut en sortir : quelle demande part, vers quel service et avec quels mots (par exemple le nom d'une ville pour la météo, les mots recherchés pour Wikipédia, les codes des deux monnaies pour les taux de change). Il reprend, pour votre version de l'app, les services listés ci-dessus, ainsi que l'abonnement, la santé et les urgences, les transferts entre vos appareils et le micro.</p>
 <ul>
-  <li><strong>Local et chiffré</strong> : le journal reste sur l'appareil, chiffré (trousseau et protection des données d'Apple, protection des données de Windows). Il est exclu des sauvegardes de l'appareil et de la sauvegarde d'Alphacoeur.</li>
-  <li><strong>Jamais envoyé</strong> : ni à l'éditeur, ni à un service, ni à vos autres appareils. Il n'est jamais synchronisé.</li>
-  <li><strong>30 jours</strong> : les sorties plus anciennes sont supprimées automatiquement ; le journal garde au plus 2 000 sorties.</li>
-  <li><strong>Pas de phrase privée</strong> : seuls les mots réellement envoyés au service (déjà nettoyés de ce qui vous concerne) y sont notés. Si le filtre de vie privée juge des mots privés, ils ne sont pas copiés dans le journal (« Mots privés : non copiés »).</li>
-  <li><strong>Effaçable</strong> : « Effacer le journal » dans l'écran « Ce qui sort », ou « Effacer toutes mes données ». Le bouton « Exporter le rapport » prépare un fichier que vous partagez ou non : rien ne part de lui-même.</li>
-  <li><strong>Sous la réponse</strong> : quand une réponse a demandé Internet, « Consulté sur Internet : … » nomme les services interrogés.</li>
+  <li><strong>Une explication, pas un enregistrement</strong> : dans la version actuelle de l'app (1.1.3), cet écran est un texte fixe. Alphacoeur ne tient pas de liste de vos requêtes : il n'y a donc rien à conserver, à synchroniser ni à envoyer à ce sujet.</li>
+  <li><strong>Pour limiter ce qui sort</strong> : désactivez « Vérifier les questions sur le web » dans les Réglages (les questions de fait ne partent plus d'elles-mêmes), laissez le bouton « IA en ligne » du chat désactivé et n'enregistrez pas de clé d'IA en ligne. Une phrase qui parle de vous ou de vos proches ne part jamais d'elle-même, quel que soit le réglage.</li>
+  <li>La version 1.1.3 n'a pas de réglage unique qui bloque toutes les sorties vers Internet. Les liens que vous ouvrez vous-même dans votre navigateur, les mises à jour par la boutique d'applications et Siri sont gérés par le système, pas par Alphacoeur.</li>
 </ul>
-<p><strong>Tout bloquer (mode 100 % local)</strong> : ce réglage de l'écran « Ce qui sort » bloque toute requête d'Alphacoeur vers Internet : recherche, météo, taux de change, images, pages web, IA en ligne, téléchargement d'un cerveau et serveur d'équipe. Alphacoeur répond alors avec ce qu'il sait faire sur l'appareil et le dit clairement quand une demande a besoin d'Internet (« Le mode 100 % local est activé… »). Les liens que vous ouvrez vous-même dans votre navigateur, les mises à jour par la boutique d'applications et Siri sont gérés par le système, pas par Alphacoeur, et ne sont pas concernés.</p>
 <h2 id="abonnement">Abonnements et paiement</h2>
 <p>Alphacoeur est gratuit au téléchargement ; l'abonnement facultatif « Alphacoeur Premium » et les abonnements de l'édition Serveur s'achètent dans l'app, par la boutique de votre appareil : <strong>App Store</strong> (iPhone, iPad, Mac) ou <strong>Microsoft Store</strong> (Windows). <strong>Le paiement est entièrement géré par la boutique</strong> : nous ne recevons aucune donnée de paiement (ni carte bancaire, ni nom, ni adresse, ni identifiant de compte). La boutique traite l'achat selon sa propre politique de confidentialité, et c'est elle qui envoie le reçu ou la facture.</p>
 <p>Alphacoeur vérifie l'abonnement sur votre appareil, dans les preuves d'achat fournies par la boutique, sans serveur chez l'éditeur : rien n'est envoyé à l'éditeur. Pour un abonnement de l'édition Serveur, la preuve d'achat de la boutique est envoyée <strong>seulement au serveur de votre équipe</strong>, sur votre réseau local, qui la vérifie lui-même, sans contacter la boutique ni l'éditeur.</p>
